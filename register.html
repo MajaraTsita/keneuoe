@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morija Cultural Festival - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programme.html">Programme</a></li>
+                
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+   
+    <main>
+        <h2>Tickets & Registration</h2>
+        
+        <h3>Pricing (Lesotho Loti / ZAR equivalent)</h3>
+        <ul class="price-list">
+            <li>Adult weekend pass: M250</li>
+            <li>Child (6–12 years): M80</li>
+            <li>Family pass (2 adults + 2 children): M550</li>
+            <li>Group of 10+ : M200 per person</li>
+            <li>International visitors: special combo (festival + museum tour) M300</li>
+        </ul>
+
+        <!-- Registration Form Container -->
+        <div style="background: white; border-radius: 40px; padding: 2rem; box-shadow: 0 10px 25px rgba(0,0,0,0.1); border: 2px solid #ffc2c9; margin-bottom: 2rem;">
+            <h3>Register Now</h3>
+            <form class="registration-form">
+                <div class="form-group">
+                    <label for="name">Full name *</label>
+                    <input type="text" id="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="pass-type">Ticket type *</label>
+                    <select id="pass-type">
+                        <option>Adult weekend pass</option>
+                        <option>Child pass</option>
+                        <option>Family pass</option>
+                        <option>Group pass</option>
+                        <option>International combo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Number of tickets *</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                </div>
+                
+                <div class="form-group">
+                    <label for="visit-date">Preferred Festival Day (optional)</label>
+                    <select id="visit-date">
+                        <option>Full Weekend (All 3 days)</option>
+                        <option>Friday Only (May 23)</option>
+                        <option>Saturday Only (May 24)</option>
+                        <option>Sunday Only (May 25)</option>
+                    </select>
+                </div>
+
+                <button type="submit">Book Now</button>
+            </form>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Morija Festival Committee — All Rights Reserved</p>
+    </footer>
+</body>
+</html>

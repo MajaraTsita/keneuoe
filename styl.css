@@ -1,0 +1,61 @@
+body{
+
+	font-family: 'Georgia',serif;
+	padding: 0;
+	background-image:url(morija.webp);
+    background-size: cover;
+    background-repeat: no-repeat; 
+	color: black;
+	padding: 1;
+	
+}
+
+
+h1{
+
+	background-color: morija.webp;
+	text-align: left;
+	padding: 10px;
+	text-decoration: blue;
+	color: black;
+}
+img{
+
+	max-width: 100%;
+	height: auto;
+	border-radius: 6px;
+	display: block;
+	margin-bottom: 1rem;
+
+}
+Nav{
+
+	background: none;
+	padding: 0;
+	text-align:center ;
+	color: black;
+	margin: 0;
+
+}
+nav a{
+
+	color: #5a3e36;
+	text-decoration: none;
+	text-align: center;
+	font-weight: bold;
+	margin-right: 1;
+	background-color: dark pink;
+	list-style-type: none;
+	padding: 0;
+
+}
+h2{
+
+	background-color: none;
+	text-align: left;
+	padding: 10px;
+	color: none;
+}
+h1,h2{
+	color: #a35f2a;
+}
